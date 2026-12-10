@@ -4,12 +4,12 @@
 
 **스타트업 정보를 조회·검색·정렬하고, 모의 투자 및 기업 비교 기능으로 확장할 수 있는 REST API 서버**
 
-![Node.js](https://img.shields.io/badge/Node.js-ESM-339933?logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4.21-000000?logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-5.22-2D3748?logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Render](https://img.shields.io/badge/Deploy-Render-46E3B7?logo=render&logoColor=black)
-![Status](https://img.shields.io/badge/status-in%20progress-yellow)
+![Node.js](https://img.shields.io/badge/Node.js-ESM-339933?logo=node.js&logoColor=white&labelColor=339933)
+![Express](https://img.shields.io/badge/Express-4.21-000000?logo=express&logoColor=white&labelColor=000000)
+![Prisma](https://img.shields.io/badge/Prisma-5.22-2D3748?logo=prisma&logoColor=white&labelColor=2D3748)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&labelColor=4169E1)
+![Render](https://img.shields.io/badge/Deploy-Render-46E3B7?logo=render&logoColor=black&labelColor=46E3B7)
+![Status](https://img.shields.io/badge/status-in%20progress-yellow?labelColor=D97706)
 
 </div>
 
